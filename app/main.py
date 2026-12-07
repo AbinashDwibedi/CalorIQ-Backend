@@ -81,7 +81,7 @@ app = FastAPI(title="CalorIQ API", version="2.2.0", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["https://my-caloriq.web.app/"],
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
