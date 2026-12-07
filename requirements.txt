@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+google-genai
+pillow
+python-dotenv
+pymongo
+pyjwt
+bcrypt
+cloudinary
+email-validator
+requests
